@@ -13,4 +13,5 @@ however there are elements that I use from others.
 for those elements see their respektiv license for more information.
 
 - Font Awesome click [Here](http://fontawesome.io/) for more info.
+- ViewerJs, click [Here](http://viewerjs.org) for more info.
 
